@@ -4,7 +4,8 @@
   "description": "criando um CRUD com uma Api Node e db PostgreSql tudo isso em conteiners Docker.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node server.js"
   },
   "repository": {
     "type": "git",
